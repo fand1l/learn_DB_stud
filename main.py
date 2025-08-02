@@ -55,14 +55,14 @@ def students_in_course():
 
 def main_menu():
     while True:
-        print("\nMenu: ")
-        print("1 - Add student")
-        print("2 - Add course")
-        print("3 - Register student for the course")
-        print("4 - Show all students")
-        print("5 - Show all courses")
-        print("6 - Show all students from the course")
-        print("0 - Exit")
+        print("\n📘 [Menu]: ")
+        print("🟢 [1] - Add student")
+        print("🟢 [2] - Add course")
+        print("🟢 [3] - Register student for the course")
+        print("🟡 [4] - Show all students")
+        print("🟡 [5] - Show all courses")
+        print("🟡 [6] - Show all students from the course")
+        print("🔴 [0] - Exit")
 
         choice = input("Choose option(number): ")
         if choice == "1":
@@ -90,8 +90,10 @@ def main_menu():
         else:
             print("Unknown command. Try again")
 
-    
-    conn.close()
+    try:
+        conn.close()
+    except NameError:
+        pass
 
 
 if __name__ == "__main__":
